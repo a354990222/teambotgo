@@ -1,4 +1,4 @@
-Author: Yongchun Liu/刘勇春 (354990222@qq.com)
+
 
 # Chaos Framework
 
